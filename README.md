@@ -12,6 +12,8 @@ Life Cycle (S-SDLC), using generative AI for
 application development and security implementation,
 with independent human security verification.
 
+Group Project by Tom, Likhitha and Borys.
+
 ## Technology Stack
 
 - Python 3.12
